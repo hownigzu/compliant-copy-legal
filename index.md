@@ -9,4 +9,4 @@ A Shopify app that generates FDA structure-function compliant copy for supplemen
 
 ## Support
 
-For any questions or support requests: compliantcopy.support@gmail.com
+For any questions or support requests: hownigzu@gmail.com

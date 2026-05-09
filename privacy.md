@@ -41,7 +41,7 @@ We do not sell your data to anyone, ever.
 - While the App is installed, we retain all data described above to operate the service.
 - When you uninstall the App, we delete shop data, product data, brand voice settings, and generation history within 30 days.
 - Subscription records may be retained for up to 7 years for tax and accounting purposes.
-- You can request earlier deletion by contacting compliantcopy.support@gmail.com.
+- You can request earlier deletion by contacting hownigzu@gmail.com.
 
 ## Security
 
@@ -52,7 +52,7 @@ We do not sell your data to anyone, ever.
 
 ## Your rights
 
-If you are a merchant in the EU, UK, or California, you have the right to access, correct, or delete the data we hold about you. Contact compliantcopy.support@gmail.com to make any such request and we will respond within 30 days.
+If you are a merchant in the EU, UK, or California, you have the right to access, correct, or delete the data we hold about you. Contact hownigzu@gmail.com to make any such request and we will respond within 30 days.
 
 ## Children's privacy
 
@@ -64,4 +64,4 @@ We may update this policy from time to time. Material changes will be communicat
 
 ## Contact
 
-For any privacy-related questions: compliantcopy.support@gmail.com
+For any privacy-related questions: hownigzu@gmail.com

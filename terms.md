@@ -29,7 +29,7 @@ By using the App, you confirm that:
 - A 7-day free trial is provided once per shop on your first subscription.
 - Plan generation limits reset at the start of each billing period.
 - You can cancel your subscription at any time from the App's Billing page or from your Shopify admin. Cancellation takes effect at the end of the current billing period.
-- Refunds are not provided for partial billing periods. If you believe you have been charged in error, contact compliantcopy.support@gmail.com.
+- Refunds are not provided for partial billing periods. If you believe you have been charged in error, contact hownigzu@gmail.com.
 
 ## AI-generated content
 
@@ -65,4 +65,4 @@ These Terms are governed by the laws of the State of Michigan, United States. Di
 
 ## Contact
 
-For any questions about these Terms: compliantcopy.support@gmail.com
+For any questions about these Terms: hownigzu@gmail.com
